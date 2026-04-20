@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Archive Quick",
+  "short_name": "Archive",
+  "version": "0.1.0",
+  "description": "One click to save the current page to archive.org, archive.today, and a local html copy.",
+  "permissions": ["activeTab", "downloads", "scripting", "storage"],
+  "host_permissions": [
+    "https://web.archive.org/*",
+    "https://archive.org/*",
+    "https://archive.today/*",
+    "https://archive.ph/*"
+  ],
+  "action": {
+    "default_title": "Archive this page",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+A",
+        "mac": "Command+Shift+A"
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Archive Quick</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="dot"></div>
+      <div>
+        <div class="name">archive quick</div>
+        <div class="sub">save this page, three ways</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="url" id="urlCard">
+    <div class="favicon" id="favicon"></div>
+    <div class="url-text">
+      <div class="title" id="title"></div>
+      <div class="host" id="host"></div>
+    </div>
+  </section>
+
+  <section class="actions">
+    <button class="btn" data-target="wayback">
+      <span class="btn-title">archive.org</span>
+      <span class="btn-sub">wayback machine, public</span>
+    </button>
+    <button class="btn" data-target="archiveToday">
+      <span class="btn-title">archive.today</span>
+      <span class="btn-sub">archive.ph mirror, public</span>
+    </button>
+    <button class="btn" data-target="local">
+      <span class="btn-title">save local</span>
+      <span class="btn-sub">html file to your downloads</span>
+    </button>
+    <button class="btn primary" id="allBtn">
+      <span class="btn-title">archive everywhere</span>
+      <span class="btn-sub">run all three</span>
+    </button>
+  </section>
+
+  <section class="history" id="historyBox">
+    <div class="history-head">
+      <span>past archives of this url</span>
+      <button class="link" id="clearBtn">clear all</button>
+    </div>
+    <ul id="historyList"></ul>
+    <div class="empty" id="historyEmpty">nothing saved for this url yet</div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
